@@ -45,16 +45,16 @@ header h1 {
 }
 
 .resultado {
-    border: 5px solid #0297bd;
+    border: 5px solid #f0f8ff;
     padding: 25px;
     text-align: center;
-    background-color: #0F1B38;
+    background-color: #152344;
     font-family: monospace;
     font-size: 18px;
 }
 
 .codigo {
-    background-color: #263238;
+    background-color: #0F1B38;
     color: white;
     padding: 18px;
     border-radius: 8px;
@@ -63,9 +63,16 @@ header h1 {
     line-height: 1.8;
 }
 
-.destaque {
-    border: 3px solid #78909c;
+.normal {
+    border-width: 5px;
+    border-style: solid;
+    border-color: #0297bd;
 }
+
+.shorthand {
+    border: 5px solid #0297bd;
+}
+
 
 .card {
     border-left: 5px solid #546e7a;
