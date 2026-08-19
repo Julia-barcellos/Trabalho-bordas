@@ -4,11 +4,81 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CSS Borders — Shorthand</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shorthand.css">
 </head>
 <body>
 
+<header>
 
+  <h1>CSS: Shorthand</h1>
+  
+</header>
+
+<main>
+  <section>
+    <h2>O que é Shorthand</h2>
+    <p>Shorthand é uma forma de escrever várias propriedades relacionadas
+    usando uma única declaração CSS.</p>
+    <p>Isso pode deixar o código mais curto e organizado.</p>
+  </section>
+
+
+  <section>
+    <h2>Shorthand de Border</h2>
+    <p>A propriedade <strong>border</strong> pode definir três características da borda:</p>
+
+    <div class="partes">
+      <div>
+        <strong>5px</strong>
+        <span>Width</span>
+      </div>
+      <div>
+        <strong>solid</strong>
+        <span>Style</span>
+      </div>
+      <div>
+        <strong>#546e7a</strong>
+        <span>Color</span>
+      </div>
+    </div>
+    <div class="resultado">
+      border: 5px solid #0297bd;
+    </div>
+  </section>
+
+
+  <section>
+    <h2>Sem Shorthand</h2>
+
+    <div class="codigo">
+      border-width: 5px;
+      <br>
+      border-style: solid;
+      <br>    
+      border-color: #546e7a;                
+    </div>
+
+    <h2>Com Shorthand</h2>
+    <div class="codigo destaque">
+      border: 5px solid #546e7a;
+    </div>
+    <p>As duas formas produzem o mesmo resultado.</p>
+  </section>
+  <section>
+    <h2>Por que usar?</h2>
+
+    <div class="card">
+      <strong>Mais organização</strong>
+      <p>O código pode ficar mais simples de visualizar.</p>
+    </div>
+    <div class="card">
+      <strong>Mais praticidade</strong>
+      <p>Várias características da borda são definidas de uma vez.</p>
+    </div>
+    
+  </section>
+
+</main>
 
 </body>
 </html>
