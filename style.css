@@ -1,0 +1,68 @@
+body {
+  background-color: #16264D;
+  color: aliceblue;
+  text-align: center;
+}
+p {
+  font-size: 18px;
+}
+
+div {
+  font-size: 18px;
+}
+
+header h1 {
+  font-size: 50px;
+}
+
+.borda {
+    padding: 20px;
+    margin: 20px 0;
+    border-style: solid;
+    border-color: #0297bd;
+    text-align: center;
+    background-color:#0F1B38;
+
+}
+
+.fina {
+    border-width: thin;
+}
+
+.media {
+    border-width: medium;
+}
+
+.grossa {
+    border-width: thick;
+}
+
+.pixels {
+    border-width: 8px;
+}
+
+
+.card {
+    border-left: 5px solid #0297bd;
+    background-color: #0F1B38;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 6px;
+}
+
+.card strong {
+    font-size: 18px;
+}
+
+.exemplo-lados {
+    border-style: solid;
+    border-color: #0297bd;
+
+    border-width: 2px 5px 10px 15px;
+
+    padding: 30px;
+    margin: 25px 0;
+    text-align: center;
+    background-color: #0F1B38;
+}
+
